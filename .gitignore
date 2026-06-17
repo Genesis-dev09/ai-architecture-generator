@@ -1,0 +1,13 @@
+# Security
+**/.env
+.env
+
+# Backend
+backend/venv/
+backend/__pycache__/
+backend/downloaded_repos/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.DS_Store
